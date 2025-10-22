@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fu Green — 輔仁大學圖書館智慧永續</title>
+  <link rel="icon" href="https://lurl.cc/RDMZT" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <div class="site-brand">
+        <img src="https://lurl.cc/RDMZT" alt="Fu Green Logo" class="logo">
+        <div>
+          <div class="site-title">Fu Green</div>
+          <div class="site-subtitle">輔仁大學圖書館智慧永續推動計畫</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#features">功能介紹</a>
+        <a href="#timeline">期程</a>
+        <a href="#impact">預期成效</a>
+        <a href="#contact">聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div class="hero-text">
+        <h1>以科技連結閱讀與永續 — Fu Green 智慧永續圖書館</h1>
+        <p>Fu Green 結合 AI 智慧管理、能源監控與永續教育，讓圖書館成為低碳學習場域。即時能源視覺化、綠色閱讀挑戰、個人永續報告與 Fu Bot 智能助理，打造校園零碳行動入口。</p>
+        <a class="cta" href="#features">了解更多功能</a>
+      </div>
+      <aside class="hero-card">
+        <div class="energy-header">
+          <div>
+            <div class="muted small">今日節能建議</div>
+            <div class="highlight">關閉未使用會議室空調 2 小時</div>
+          </div>
+          <div class="text-right">
+            <div class="muted small">本月減碳</div>
+            <div class="highlight big">1.8 kg CO₂e</div>
+          </div>
+        </div>
+        <canvas id="energyChart"></canvas>
+        <div class="kpi">
+          <div class="item"><div class="num">5,230+</div><div class="muted">綠色閱讀參與人次</div></div>
+          <div class="item"><div class="num">+34%</div><div class="muted">電子書借閱成長</div></div>
+          <div class="item"><div class="num">−12%</div><div class="muted">能源消耗下降</div></div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="features" class="container">
+      <h2>主要功能</h2>
+      <div class="features">
+        <div class="card"><h3>能源監控儀表板</h3><p class="muted">即時顯示空調、照明、人流與能源趨勢，輔以節能建議。</p></div>
+        <div class="card"><h3>綠色閱讀挑戰</h3><p class="muted">閱讀任務、綠點兌換與減碳成效自動追蹤。</p></div>
+        <div class="card"><h3>個人永續報告</h3><p class="muted">每月生成減碳與行為建議報告，提供視覺化圖表。</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact-section">
+      <h2>聯絡與合作</h2>
+      <div class="card contact-card">
+        <div><strong>圖書館永續小組</strong><br/><span class="muted">library-sdgs@gmail.com</span></div>
+        <a href="https://fu-green.app" target="_blank" class="cta">加入 Fu Green 公測</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://b84377-beep.github.io/fugreen/" class="back-home">返回首頁</a>
+    <div class="footer-inner">
+      <img src="https://lurl.cc/RDMZT" alt="FG" class="footer-logo">
+      <div><strong>Fu Green</strong><br/><span class="muted small">輔仁大學圖書館智慧永續推動計畫 — 期末報告視覺化</span></div>
+      <div class="muted small">© 輔仁大學圖書館 • 2025</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
